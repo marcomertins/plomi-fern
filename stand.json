@@ -1,0 +1,15 @@
+{
+ "nr": 3,
+ "app": {
+  "version": 6,
+  "url": "plomi-6.apk",
+  "sha256": "ca678c9a8e4af5b0732e86624c5b1c194cebb3b9cc228e4ebab8e667aec1d370"
+ },
+ "dateien": [
+  {
+   "ziel": "anweisung-cloud.txt",
+   "url": "datei-anweisung-cloud.txt",
+   "sha256": "f2e8fa589a37d88ef8971d5f3e01c7bc6ab7a41b6899cfeb59e667efcbb7b6b1"
+  }
+ ]
+}
