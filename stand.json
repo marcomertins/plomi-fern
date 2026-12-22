@@ -1,8 +1,15 @@
 {
- "nr": 4,
+ "nr": 5,
  "app": {
-  "version": 8,
-  "url": "plomi-8.apk",
-  "sha256": "3ec747e08d384628845fbfd0fa34e3b96138c5c549e3fdea2698a4ed2899953c"
- }
+  "version": 9,
+  "url": "plomi-9.apk",
+  "sha256": "6d003f721c006eb69955b01a74dd66f44944064323584315d13db801e3aa9444"
+ },
+ "dateien": [
+  {
+   "ziel": "anweisung-cloud.txt",
+   "url": "datei-anweisung-cloud.txt",
+   "sha256": "b39dc2594e334c5a0f5cfd7407b147909399c3b8a108db6618fded0966f0a45c"
+  }
+ ]
 }
