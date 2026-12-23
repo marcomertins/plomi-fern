@@ -1,15 +1,15 @@
 {
- "nr": 8,
+ "nr": 9,
  "app": {
-  "version": 13,
-  "url": "plomi-13.apk",
-  "sha256": "6b060ba032fe0b381e640c1a5ce8f9143a0a42b4afab05ab81d86541eca9d50a"
+  "version": 14,
+  "url": "plomi-14.apk",
+  "sha256": "88c47631b037a86b5514ae22a388b06432c52a530bb440d12d2cdf3e729a4b9e"
  },
  "dateien": [
   {
    "ziel": "anweisung-cloud.txt",
    "url": "datei-anweisung-cloud.txt",
-   "sha256": "f346b0aaadf33ad505a4762f430e18981673e43864e8eb6475d9822875cbdc9a"
+   "sha256": "d5aa6ab021344cae42664a382eb29549c1c704cee9a2b0ba258498c5df8df7ee"
   },
   {
    "ziel": "fern/messen.json",
