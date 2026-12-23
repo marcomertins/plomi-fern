@@ -1,9 +1,9 @@
 {
- "nr": 7,
+ "nr": 8,
  "app": {
-  "version": 12,
-  "url": "plomi-12.apk",
-  "sha256": "c72b3b6824095af8cbae9e2bdefa66ec0860c478f55c169dab95d7376a33ba57"
+  "version": 13,
+  "url": "plomi-13.apk",
+  "sha256": "6b060ba032fe0b381e640c1a5ce8f9143a0a42b4afab05ab81d86541eca9d50a"
  },
  "dateien": [
   {
@@ -14,7 +14,7 @@
   {
    "ziel": "fern/messen.json",
    "url": "datei-fern_messen.json",
-   "sha256": "84157b963ce7b348fc2bf1a401dd4d7efa4429b3741055a35838390092cdbfb3"
+   "sha256": "201ea6b3e169c1c8434355670acbe219f170452cc9cbf643ad3807de55a58098"
   }
  ]
 }
