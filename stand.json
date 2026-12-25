@@ -1,9 +1,9 @@
 {
- "nr": 10,
+ "nr": 11,
  "app": {
-  "version": 15,
-  "url": "plomi-15.apk",
-  "sha256": "ee587802e6cf182e49387129af041a3550e14b71ce3dcd945c35b14f0aa81140"
+  "version": 16,
+  "url": "plomi-16.apk",
+  "sha256": "8aabd314a9c03145aad6256bfaadf17bb59aac5d76bf6dce586775f456fedcc5"
  },
  "dateien": [
   {
